@@ -1,4 +1,4 @@
-# Daily TL;DR — November 27, 2026
+# Daily TL;DR — November 28, 2026
 
 ## Portfolio
 | Ticker | Price | Change |
@@ -22,13 +22,13 @@
 | DUOL  | $   155.34 | ▲ +1.89 (+1.23%) |
 
 ## Global News
+- Argentina's bid to stop Falklands oil drilling rejected
+- Dozens killed in Myanmar military strikes on wedding venue and school
+- Two staff killed in Israeli strike on Gaza medical clinic, MSF says
+- OpenAI counter-sues Apple over alleged theft of trade secrets
+- Afghanistan explosion kills 10 students and injures more than 100, official says
+- Australian wrestler Bronson Reed dies aged 38, WWE says
 - Spanish PM and rivals rally supporters in final pitch for votes
-- Zelensky criticises 'strange' Trump-Putin friendship in BBC interview
-- Weary of war but with no sign of backing down, Kyiv faces another punishing winter
-- 'We couldn't give up that easily': Marching bands scramble to cover costs after Thanksgiving parade rearranged
-- Brazil pushes back on Macron calling its meat 'doped'
-- Prosecutors seek 25-year prison term for 'poison seller' Kenneth Law
-- Capsized tanker carrying 7,000 tonnes of diesel to be towed away from Ibiza
 
 ---
-_Updated 2026-11-27_
+_Updated 2026-11-28_
