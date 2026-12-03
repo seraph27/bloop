@@ -1,34 +1,34 @@
-# Daily TL;DR — December 02, 2026
+# Daily TL;DR — December 03, 2026
 
 ## Portfolio
 | Ticker | Price | Change |
 |--------|------:|-------:|
-| NVDA  | $   156.67 | ▲ +4.12 (+2.70%) |
-| SPGI  | $   460.46 | ▼ -1.59 (-0.34%) |
-| META  | $   647.97 | ▲ +14.50 (+2.29%) |
-| AAPL  | $   351.19 | ▼ -2.81 (-0.79%) |
-| MSFT  | $   475.46 | ▼ -11.74 (-2.41%) |
-| GOOG  | $   296.60 | ▲ +4.82 (+1.65%) |
-| TSM   | $   378.32 | ▲ +12.95 (+3.54%) |
-| IONQ  | $    27.89 | ▲ +1.63 (+6.21%) |
-| COST  | $  1077.06 | ▼ -2.67 (-0.25%) |
-| ASML  | $  1332.50 | ▲ +16.37 (+1.24%) |
-| SPYM  | $    87.00 | ▲ +0.85 (+0.99%) |
-| LLY   | $  1376.94 | ▼ -17.38 (-1.25%) |
-| OKLO  | $    23.06 | ▲ +1.42 (+6.56%) |
-| V     | $   424.97 | ▼ -3.78 (-0.88%) |
-| MA    | $   661.42 | ▼ -2.35 (-0.35%) |
-| AMZN  | $   262.48 | ▲ +3.74 (+1.45%) |
-| DUOL  | $   158.54 | ▲ +6.81 (+4.49%) |
+| NVDA  | $   152.00 | ▲ +0.28 (+0.18%) |
+| SPGI  | $   458.72 | ▼ -9.28 (-1.98%) |
+| META  | $   631.66 | ▼ -14.64 (-2.26%) |
+| AAPL  | $   345.80 | ▼ -5.15 (-1.47%) |
+| MSFT  | $   468.78 | ▼ -7.76 (-1.63%) |
+| GOOG  | $   287.88 | ▼ -0.61 (-0.21%) |
+| TSM   | $   377.87 | ▲ +7.26 (+1.96%) |
+| IONQ  | $    34.13 | ▲ +5.34 (+18.55%) |
+| COST  | $  1097.24 | ▲ +6.95 (+0.64%) |
+| ASML  | $  1371.80 | ▲ +60.35 (+4.60%) |
+| SPYM  | — | — |
+| LLY   | $  1379.72 | ▼ -30.83 (-2.19%) |
+| OKLO  | $    23.22 | ▲ +0.54 (+2.40%) |
+| V     | $   428.78 | ▼ -4.33 (-1.00%) |
+| MA    | $   663.37 | ▼ -8.82 (-1.31%) |
+| AMZN  | $   260.92 | ▼ -1.55 (-0.59%) |
+| DUOL  | $   153.09 | ▲ +1.43 (+0.94%) |
 
 ## Global News
-- Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96
-- Asbestos in the air: Russian strikes spark fears of hidden health crisis in Ukraine
-- US considering new Arctic strategy that would push allies to ramp up security spending
-- China tested a new space-based weapon, Pentagon says
-- North Korea and China pledged closer ties in Kim's first state visit
-- Several injured in fire at Central African Republic facility housing US-deported migrants
-- Chinese cuisine gains Unesco cultural heritage status
+- Tech companies issue urgent call for advanced security over AI threat
+- Record-breaking El Niño pushes global temperatures to new heights
+- Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv
+- 'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'
+- Race to form new Israeli governing coalition hit by ultimatum
+- Modi's bills to dramatically expand parliament cleared by lawmakers
+- Norway ousts Nobel Peace Prize chair in rare move
 
 ---
-_Updated 2026-12-02_
+_Updated 2026-12-03_
