@@ -1,34 +1,34 @@
-# Daily TL;DR — December 03, 2026
+# Daily TL;DR — December 04, 2026
 
 ## Portfolio
 | Ticker | Price | Change |
 |--------|------:|-------:|
-| NVDA  | $   152.00 | ▲ +0.28 (+0.18%) |
-| SPGI  | $   458.72 | ▼ -9.28 (-1.98%) |
-| META  | $   631.66 | ▼ -14.64 (-2.26%) |
-| AAPL  | $   345.80 | ▼ -5.15 (-1.47%) |
-| MSFT  | $   468.78 | ▼ -7.76 (-1.63%) |
-| GOOG  | $   287.88 | ▼ -0.61 (-0.21%) |
-| TSM   | $   377.87 | ▲ +7.26 (+1.96%) |
-| IONQ  | $    34.13 | ▲ +5.34 (+18.55%) |
-| COST  | $  1097.24 | ▲ +6.95 (+0.64%) |
-| ASML  | $  1371.80 | ▲ +60.35 (+4.60%) |
-| SPYM  | — | — |
-| LLY   | $  1379.72 | ▼ -30.83 (-2.19%) |
-| OKLO  | $    23.22 | ▲ +0.54 (+2.40%) |
-| V     | $   428.78 | ▼ -4.33 (-1.00%) |
-| MA    | $   663.37 | ▼ -8.82 (-1.31%) |
-| AMZN  | $   260.92 | ▼ -1.55 (-0.59%) |
-| DUOL  | $   153.09 | ▲ +1.43 (+0.94%) |
+| NVDA  | $   138.81 | ▼ -11.76 (-7.81%) |
+| SPGI  | $   469.16 | ▲ +8.09 (+1.75%) |
+| META  | $   625.70 | ▼ -1.81 (-0.29%) |
+| AAPL  | $   345.87 | ▼ -0.98 (-0.28%) |
+| MSFT  | $   450.00 | ▼ -17.11 (-3.66%) |
+| GOOG  | $   281.75 | ▼ -5.99 (-2.08%) |
+| TSM   | $   358.41 | ▼ -17.64 (-4.69%) |
+| IONQ  | — | — |
+| COST  | $  1105.04 | ▲ +9.78 (+0.89%) |
+| ASML  | $  1323.35 | ▼ -44.87 (-3.28%) |
+| SPYM  | $    85.71 | ▼ -1.29 (-1.48%) |
+| LLY   | $  1424.07 | ▲ +33.12 (+2.38%) |
+| OKLO  | $    19.76 | ▼ -2.96 (-13.03%) |
+| V     | $   430.97 | ▲ +0.64 (+0.15%) |
+| MA    | $   668.06 | ▲ +1.23 (+0.18%) |
+| AMZN  | $   254.52 | ▼ -4.26 (-1.65%) |
+| DUOL  | $   161.30 | ▲ +5.32 (+3.41%) |
 
 ## Global News
-- Tech companies issue urgent call for advanced security over AI threat
-- Record-breaking El Niño pushes global temperatures to new heights
-- Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv
-- 'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'
-- Race to form new Israeli governing coalition hit by ultimatum
-- Modi's bills to dramatically expand parliament cleared by lawmakers
-- Norway ousts Nobel Peace Prize chair in rare move
+- Five killed in explosion at Russian nuclear centre, officials say
+- Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress
+- Ex-Trump adviser John Bolton jailed for mishandling classified material
+- She spent millions on her ex-husband and his family - then they brutally killed her
+- Russia's claims of Burnham-Macron call 'a new low', say UK and France
+- Nvidia shares tumble and US markets slide on ongoing AI concerns
+- Botswana Star diamond set for world tour before it is cut up and auctioned
 
 ---
-_Updated 2026-12-03_
+_Updated 2026-12-04_
