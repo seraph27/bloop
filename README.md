@@ -1,4 +1,4 @@
-# Daily TL;DR — December 04, 2026
+# Daily TL;DR — December 05, 2026
 
 ## Portfolio
 | Ticker | Price | Change |
@@ -10,7 +10,7 @@
 | MSFT  | $   450.00 | ▼ -17.11 (-3.66%) |
 | GOOG  | $   281.75 | ▼ -5.99 (-2.08%) |
 | TSM   | $   358.41 | ▼ -17.64 (-4.69%) |
-| IONQ  | — | — |
+| IONQ  | $    30.99 | ▼ -3.65 (-10.54%) |
 | COST  | $  1105.04 | ▲ +9.78 (+0.89%) |
 | ASML  | $  1323.35 | ▼ -44.87 (-3.28%) |
 | SPYM  | $    85.71 | ▼ -1.29 (-1.48%) |
@@ -22,13 +22,13 @@
 | DUOL  | $   161.30 | ▲ +5.32 (+3.41%) |
 
 ## Global News
-- Five killed in explosion at Russian nuclear centre, officials say
-- Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress
-- Ex-Trump adviser John Bolton jailed for mishandling classified material
-- She spent millions on her ex-husband and his family - then they brutally killed her
-- Russia's claims of Burnham-Macron call 'a new low', say UK and France
-- Nvidia shares tumble and US markets slide on ongoing AI concerns
-- Botswana Star diamond set for world tour before it is cut up and auctioned
+- US military executes Fort Hood attacker by firing squad
+- Three foreigners among eight killed in militant attack on Pakistan mine
+- From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?
+- Luigi Mangione's lawyers ask for 25-year maximum sentence
+- Pilot rescued after US fighter jet downed in Strait of Hormuz
+- Hezbollah says it is launching political movement to defend its existence
+- Trump renames California forest after film star John Wayne
 
 ---
-_Updated 2026-12-04_
+_Updated 2026-12-05_
