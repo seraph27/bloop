@@ -1,4 +1,4 @@
-# Daily TL;DR — December 05, 2026
+# Daily TL;DR — December 06, 2026
 
 ## Portfolio
 | Ticker | Price | Change |
@@ -22,13 +22,13 @@
 | DUOL  | $   161.30 | ▲ +5.32 (+3.41%) |
 
 ## Global News
-- US military executes Fort Hood attacker by firing squad
-- Three foreigners among eight killed in militant attack on Pakistan mine
-- From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?
-- Luigi Mangione's lawyers ask for 25-year maximum sentence
-- Pilot rescued after US fighter jet downed in Strait of Hormuz
-- Hezbollah says it is launching political movement to defend its existence
-- Trump renames California forest after film star John Wayne
+- Crowds gather on Bondi Beach to mark anniversary of mass shooting
+- Democratic Senate leader Chuck Schumer will not seek re-election in 2028
+- New Yorkers march to honour immigrant chef killed in subway attack
+- Hamas military chief killed in overnight Gaza strike
+- Iran says women can ride motorcycles - but only if they wear a hijab
+- French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival
+- Gambian president wins third term in tight election
 
 ---
-_Updated 2026-12-05_
+_Updated 2026-12-06_
