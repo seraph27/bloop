@@ -1,34 +1,34 @@
-# Daily TL;DR — December 06, 2026
+# Daily TL;DR — December 08, 2026
 
 ## Portfolio
 | Ticker | Price | Change |
 |--------|------:|-------:|
-| NVDA  | $   138.81 | ▼ -11.76 (-7.81%) |
-| SPGI  | $   469.16 | ▲ +8.09 (+1.75%) |
-| META  | $   625.70 | ▼ -1.81 (-0.29%) |
-| AAPL  | $   345.87 | ▼ -0.98 (-0.28%) |
-| MSFT  | $   450.00 | ▼ -17.11 (-3.66%) |
-| GOOG  | $   281.75 | ▼ -5.99 (-2.08%) |
-| TSM   | $   358.41 | ▼ -17.64 (-4.69%) |
-| IONQ  | $    30.99 | ▼ -3.65 (-10.54%) |
-| COST  | $  1105.04 | ▲ +9.78 (+0.89%) |
-| ASML  | $  1323.35 | ▼ -44.87 (-3.28%) |
-| SPYM  | $    85.71 | ▼ -1.29 (-1.48%) |
-| LLY   | $  1424.07 | ▲ +33.12 (+2.38%) |
-| OKLO  | $    19.76 | ▼ -2.96 (-13.03%) |
-| V     | $   430.97 | ▲ +0.64 (+0.15%) |
-| MA    | $   668.06 | ▲ +1.23 (+0.18%) |
-| AMZN  | $   254.52 | ▼ -4.26 (-1.65%) |
-| DUOL  | $   161.30 | ▲ +5.32 (+3.41%) |
+| NVDA  | $   130.87 | ▼ -7.94 (-5.72%) |
+| SPGI  | $   475.33 | ▲ +6.17 (+1.32%) |
+| META  | $   650.60 | ▲ +24.90 (+3.98%) |
+| AAPL  | $   349.46 | ▲ +3.59 (+1.04%) |
+| MSFT  | $   458.57 | ▲ +8.57 (+1.90%) |
+| GOOG  | $   283.98 | ▲ +2.45 (+0.87%) |
+| TSM   | $   340.80 | ▼ -17.61 (-4.91%) |
+| IONQ  | $    31.21 | ▲ +0.22 (+0.71%) |
+| COST  | $  1096.73 | ▼ -8.31 (-0.75%) |
+| ASML  | $  1333.57 | ▲ +10.22 (+0.77%) |
+| SPYM  | $    84.90 | ▼ -0.81 (-0.95%) |
+| LLY   | $  1428.54 | ▲ +4.47 (+0.31%) |
+| OKLO  | $    18.52 | ▼ -1.24 (-6.28%) |
+| V     | $   433.56 | ▲ +2.59 (+0.60%) |
+| MA    | $   674.55 | ▲ +6.49 (+0.97%) |
+| AMZN  | $   255.26 | ▲ +0.74 (+0.29%) |
+| DUOL  | $   162.92 | ▲ +1.62 (+1.00%) |
 
 ## Global News
-- Crowds gather on Bondi Beach to mark anniversary of mass shooting
-- Democratic Senate leader Chuck Schumer will not seek re-election in 2028
-- New Yorkers march to honour immigrant chef killed in subway attack
-- Hamas military chief killed in overnight Gaza strike
-- Iran says women can ride motorcycles - but only if they wear a hijab
-- French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival
-- Gambian president wins third term in tight election
+- Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM
+- Eisenkot's plan could make him Israel's next PM - but it's a gamble
+- Nvidia shares fall further as Huang's affair delays financial filing
+- Belgian murderer swaps clothes with daughter to escape prison
+- What we know about New York subway killing of chef Liang Jie Cai
+- New stained-glass windows unveiled in Notre-Dame Cathedral
+- White House uses $300m in settlement funds for Trump's DC projects
 
 ---
-_Updated 2026-12-06_
+_Updated 2026-12-08_
