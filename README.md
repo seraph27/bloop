@@ -1,34 +1,34 @@
-# Daily TL;DR — December 09, 2026
+# Daily TL;DR — December 10, 2026
 
 ## Portfolio
 | Ticker | Price | Change |
 |--------|------:|-------:|
-| NVDA  | $   129.86 | ▼ -1.01 (-0.77%) |
-| SPGI  | $   478.61 | ▲ +3.28 (+0.69%) |
-| META  | — | — |
-| AAPL  | $   354.05 | ▲ +4.59 (+1.31%) |
-| MSFT  | $   476.88 | ▲ +18.31 (+3.99%) |
-| GOOG  | — | — |
-| TSM   | $   337.64 | ▼ -3.16 (-0.93%) |
-| IONQ  | — | — |
-| COST  | $  1085.86 | ▼ -10.87 (-0.99%) |
-| ASML  | $  1329.57 | ▼ -4.00 (-0.30%) |
-| SPYM  | $    85.25 | ▲ +0.35 (+0.41%) |
-| LLY   | $  1424.10 | ▼ -4.44 (-0.31%) |
-| OKLO  | — | — |
-| V     | $   437.47 | ▲ +3.91 (+0.90%) |
-| MA    | $   677.43 | ▲ +2.88 (+0.43%) |
-| AMZN  | $   259.43 | ▲ +4.17 (+1.63%) |
-| DUOL  | — | — |
+| NVDA  | $   132.82 | ▲ +2.96 (+2.28%) |
+| SPGI  | $   474.97 | ▼ -3.64 (-0.76%) |
+| META  | $   651.17 | ▼ -9.45 (-1.43%) |
+| AAPL  | $   352.27 | ▼ -1.78 (-0.50%) |
+| MSFT  | $   457.89 | ▼ -18.99 (-3.98%) |
+| GOOG  | $   278.59 | ▼ -1.47 (-0.52%) |
+| TSM   | $   341.43 | ▲ +3.79 (+1.12%) |
+| IONQ  | $    32.17 | ▲ +1.12 (+3.61%) |
+| COST  | $  1081.25 | ▼ -4.61 (-0.42%) |
+| ASML  | $  1309.24 | ▼ -20.33 (-1.53%) |
+| SPYM  | $    85.29 | ▲ +0.04 (+0.05%) |
+| LLY   | $  1407.69 | ▼ -16.41 (-1.15%) |
+| OKLO  | $    19.70 | ▲ +0.62 (+3.25%) |
+| V     | — | — |
+| MA    | $   676.70 | ▼ -0.73 (-0.11%) |
+| AMZN  | $   257.55 | ▼ -1.88 (-0.72%) |
+| DUOL  | $   167.40 | ▲ +1.75 (+1.06%) |
 
 ## Global News
-- World on borrowed time with AI safety, Microsoft warns
-- Far right takes power in German state for first time since World War Two
-- Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China
-- Batman and Daredevil comic book author Frank Miller dies at 69
-- Estonia questions whether Nato ready to fend off Russian threat by 2030
-- French right-winger Lisnard shakes up presidential race and challenges front-runners
-- Alexandria Ocasio-Cortez to run for Senate in 2028
+- Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party
+- Why this super El Niño is raising new questions about our changing climate
+- Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal
+- Can $34,000 buy you a decent job in China? This family thought so
+- Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support
+- Federal Reserve hikes US interest rate and signals further rises likely in 2027
+- Has Australia's under-16s social media ban worked, one year on?
 
 ---
-_Updated 2026-12-09_
+_Updated 2026-12-10_
