@@ -1,34 +1,34 @@
-# Daily TL;DR — December 10, 2026
+# Daily TL;DR — December 11, 2026
 
 ## Portfolio
 | Ticker | Price | Change |
 |--------|------:|-------:|
-| NVDA  | $   132.82 | ▲ +2.96 (+2.28%) |
-| SPGI  | $   474.97 | ▼ -3.64 (-0.76%) |
-| META  | $   651.17 | ▼ -9.45 (-1.43%) |
-| AAPL  | $   352.27 | ▼ -1.78 (-0.50%) |
-| MSFT  | $   457.89 | ▼ -18.99 (-3.98%) |
-| GOOG  | $   278.59 | ▼ -1.47 (-0.52%) |
-| TSM   | $   341.43 | ▲ +3.79 (+1.12%) |
-| IONQ  | $    32.17 | ▲ +1.12 (+3.61%) |
-| COST  | $  1081.25 | ▼ -4.61 (-0.42%) |
-| ASML  | $  1309.24 | ▼ -20.33 (-1.53%) |
-| SPYM  | $    85.29 | ▲ +0.04 (+0.05%) |
-| LLY   | $  1407.69 | ▼ -16.41 (-1.15%) |
-| OKLO  | $    19.70 | ▲ +0.62 (+3.25%) |
-| V     | — | — |
-| MA    | $   676.70 | ▼ -0.73 (-0.11%) |
-| AMZN  | $   257.55 | ▼ -1.88 (-0.72%) |
-| DUOL  | $   167.40 | ▲ +1.75 (+1.06%) |
+| NVDA  | $   125.57 | ▼ -7.25 (-5.46%) |
+| SPGI  | $   460.61 | ▼ -14.36 (-3.02%) |
+| META  | $   649.34 | ▼ -1.83 (-0.28%) |
+| AAPL  | $   341.43 | ▼ -10.84 (-3.08%) |
+| MSFT  | $   441.60 | ▼ -16.29 (-3.56%) |
+| GOOG  | $   268.34 | ▼ -10.25 (-3.68%) |
+| TSM   | $   324.26 | ▼ -16.11 (-4.73%) |
+| IONQ  | $    30.02 | ▼ -2.15 (-6.68%) |
+| COST  | $  1066.32 | ▼ -14.93 (-1.38%) |
+| ASML  | $  1247.01 | ▼ -62.23 (-4.75%) |
+| SPYM  | $    82.78 | ▼ -2.51 (-2.94%) |
+| LLY   | $  1369.98 | ▼ -37.71 (-2.68%) |
+| OKLO  | $    18.40 | ▼ -1.30 (-6.60%) |
+| V     | $   430.51 | ▼ -9.21 (-2.09%) |
+| MA    | $   663.34 | ▼ -13.36 (-1.97%) |
+| AMZN  | $   249.89 | ▼ -7.66 (-2.97%) |
+| DUOL  | $   157.59 | ▼ -9.81 (-5.86%) |
 
 ## Global News
-- Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party
-- Why this super El Niño is raising new questions about our changing climate
-- Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal
-- Can $34,000 buy you a decent job in China? This family thought so
-- Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support
-- Federal Reserve hikes US interest rate and signals further rises likely in 2027
-- Has Australia's under-16s social media ban worked, one year on?
+- Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu
+- Gadi Eisenkot is Israel's new PM – how could it change the country?
+- Anthony Albanese reassures Australians after high profile cyber attacks
+- Cubans' mental health at breaking point as US blockade bites
+- Who is Time Person of The Year Dario Amodei?
+- 'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef
+- Buyer of Princess Diana's $5.8m 'revenge dress' revealed
 
 ---
-_Updated 2026-12-10_
+_Updated 2026-12-11_
