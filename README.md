@@ -1,34 +1,34 @@
-# Daily TL;DR — December 11, 2026
+# Daily TL;DR — December 12, 2026
 
 ## Portfolio
 | Ticker | Price | Change |
 |--------|------:|-------:|
-| NVDA  | $   125.57 | ▼ -7.25 (-5.46%) |
-| SPGI  | $   460.61 | ▼ -14.36 (-3.02%) |
-| META  | $   649.34 | ▼ -1.83 (-0.28%) |
-| AAPL  | $   341.43 | ▼ -10.84 (-3.08%) |
-| MSFT  | $   441.60 | ▼ -16.29 (-3.56%) |
-| GOOG  | $   268.34 | ▼ -10.25 (-3.68%) |
-| TSM   | $   324.26 | ▼ -16.11 (-4.73%) |
-| IONQ  | $    30.02 | ▼ -2.15 (-6.68%) |
-| COST  | $  1066.32 | ▼ -14.93 (-1.38%) |
-| ASML  | $  1247.01 | ▼ -62.23 (-4.75%) |
-| SPYM  | $    82.78 | ▼ -2.51 (-2.94%) |
-| LLY   | $  1369.98 | ▼ -37.71 (-2.68%) |
-| OKLO  | $    18.40 | ▼ -1.30 (-6.60%) |
-| V     | $   430.51 | ▼ -9.21 (-2.09%) |
-| MA    | $   663.34 | ▼ -13.36 (-1.97%) |
-| AMZN  | $   249.89 | ▼ -7.66 (-2.97%) |
-| DUOL  | $   157.59 | ▼ -9.81 (-5.86%) |
+| NVDA  | $   127.53 | ▲ +1.96 (+1.56%) |
+| SPGI  | $   459.89 | ▼ -0.72 (-0.16%) |
+| META  | $   687.34 | ▲ +38.00 (+5.85%) |
+| AAPL  | $   338.65 | ▼ -2.78 (-0.81%) |
+| MSFT  | $   439.91 | ▼ -1.69 (-0.38%) |
+| GOOG  | $   264.80 | ▼ -3.54 (-1.32%) |
+| TSM   | $   330.97 | ▲ +6.71 (+2.07%) |
+| IONQ  | $    29.00 | ▼ -1.02 (-3.40%) |
+| COST  | $  1048.88 | ▼ -17.44 (-1.64%) |
+| ASML  | $  1313.11 | ▲ +66.10 (+5.30%) |
+| SPYM  | $    82.69 | ▲ +0.23 (+0.27%) |
+| LLY   | $  1374.86 | ▲ +4.88 (+0.36%) |
+| OKLO  | $    18.13 | ▼ -0.27 (-1.47%) |
+| V     | $   429.40 | ▼ -1.11 (-0.26%) |
+| MA    | $   661.33 | ▼ -2.01 (-0.30%) |
+| AMZN  | $   252.39 | ▲ +2.50 (+1.00%) |
+| DUOL  | $   166.38 | ▲ +8.79 (+5.58%) |
 
 ## Global News
-- Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu
-- Gadi Eisenkot is Israel's new PM – how could it change the country?
-- Anthony Albanese reassures Australians after high profile cyber attacks
-- Cubans' mental health at breaking point as US blockade bites
-- Who is Time Person of The Year Dario Amodei?
-- 'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef
-- Buyer of Princess Diana's $5.8m 'revenge dress' revealed
+- Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires
+- Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine
+- One person killed in 'targeted attack on Muslim community' at Milwaukee mosque
+- Senate passes funding bill to avert US government shutdown
+- Harry, Meghan and ex-PMs' passports appear to have been exposed in breach
+- Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on
+- Cyclone lashes Maldives after triggering floods in Sri Lanka
 
 ---
-_Updated 2026-12-11_
+_Updated 2026-12-12_
