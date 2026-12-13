@@ -1,4 +1,4 @@
-# Daily TL;DR — December 12, 2026
+# Daily TL;DR — December 13, 2026
 
 ## Portfolio
 | Ticker | Price | Change |
@@ -22,13 +22,13 @@
 | DUOL  | $   166.38 | ▲ +8.79 (+5.58%) |
 
 ## Global News
-- Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires
-- Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine
-- One person killed in 'targeted attack on Muslim community' at Milwaukee mosque
-- Senate passes funding bill to avert US government shutdown
-- Harry, Meghan and ex-PMs' passports appear to have been exposed in breach
-- Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on
-- Cyclone lashes Maldives after triggering floods in Sri Lanka
+- Blast at Serbia explosives factory kills 11 and injures more than 1,700
+- 'It's a catastrophe': Moment blast rips through Serbia explosives factory
+- Serbia explosion survivors describe waking to screams and blasts rocking homes
+- Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US 
+- 500 applications and no luck: A top student's battle to find a job in China
+- Belgium's prime minister resigns after failed budget negotiations
+- Gaza doctors save baby delivered from mother killed in Israeli air strike
 
 ---
-_Updated 2026-12-12_
+_Updated 2026-12-13_
