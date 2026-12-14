@@ -1,4 +1,4 @@
-# Daily TL;DR — December 13, 2026
+# Daily TL;DR — December 14, 2026
 
 ## Portfolio
 | Ticker | Price | Change |
@@ -22,13 +22,13 @@
 | DUOL  | $   166.38 | ▲ +8.79 (+5.58%) |
 
 ## Global News
-- Blast at Serbia explosives factory kills 11 and injures more than 1,700
-- 'It's a catastrophe': Moment blast rips through Serbia explosives factory
-- Serbia explosion survivors describe waking to screams and blasts rocking homes
-- Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US 
-- 500 applications and no luck: A top student's battle to find a job in China
-- Belgium's prime minister resigns after failed budget negotiations
-- Gaza doctors save baby delivered from mother killed in Israeli air strike
+- Burnham will call out Putin if he joins G20 via video
+- Israel's new foreign minister says suffering of Gazans is 'human tragedy'
+- Serbia explosion death toll rises to 14 as thousands still displaced
+- Smoke rises from site of Serbia blast as cause remains unclear
+- A year on from Bondi shooting, a divided Australia looks for hope
+- Canada's former Prime Minister Paul Martin dies aged 88
+- Journey drummer Deen Castronovo dies aged 62
 
 ---
-_Updated 2026-12-13_
+_Updated 2026-12-14_
