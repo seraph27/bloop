@@ -1,34 +1,34 @@
-# Daily TL;DR — December 16, 2026
+# Daily TL;DR — December 17, 2026
 
 ## Portfolio
 | Ticker | Price | Change |
 |--------|------:|-------:|
-| NVDA  | $   123.28 | ▲ +4.06 (+3.41%) |
-| SPGI  | $   448.22 | ▲ +8.76 (+1.99%) |
-| META  | $   677.91 | ▲ +20.19 (+3.07%) |
-| AAPL  | $   326.57 | ▼ -1.11 (-0.34%) |
-| MSFT  | $   422.29 | ▲ +0.01 (+0.00%) |
-| GOOG  | $   261.96 | ▲ +3.04 (+1.17%) |
-| TSM   | $   333.40 | ▲ +15.99 (+5.04%) |
-| IONQ  | $    29.97 | ▲ +0.21 (+0.71%) |
-| COST  | $  1013.51 | ▲ +1.70 (+0.17%) |
-| ASML  | $  1329.46 | ▲ +57.47 (+4.52%) |
-| SPYM  | $    81.60 | ▲ +0.85 (+1.05%) |
-| LLY   | $  1331.11 | ▼ -16.37 (-1.21%) |
-| OKLO  | $    18.60 | ▲ +0.37 (+2.03%) |
-| V     | $   418.96 | ▲ +1.90 (+0.46%) |
-| MA    | $   642.64 | ▲ +2.76 (+0.43%) |
-| AMZN  | $   250.29 | ▼ -0.58 (-0.23%) |
-| DUOL  | $   164.40 | ▲ +3.10 (+1.92%) |
+| NVDA  | $   138.11 | ▲ +14.83 (+12.03%) |
+| SPGI  | $   452.00 | ▲ +3.78 (+0.84%) |
+| META  | $   702.71 | ▲ +24.80 (+3.66%) |
+| AAPL  | $   328.59 | ▲ +2.02 (+0.62%) |
+| MSFT  | $   440.66 | ▲ +18.37 (+4.35%) |
+| GOOG  | $   276.12 | ▲ +14.16 (+5.41%) |
+| TSM   | $   356.29 | ▲ +22.89 (+6.87%) |
+| IONQ  | $    33.06 | ▲ +3.09 (+10.31%) |
+| COST  | $  1018.78 | ▲ +5.27 (+0.52%) |
+| ASML  | $  1395.03 | ▲ +65.57 (+4.93%) |
+| SPYM  | $    84.20 | ▲ +2.60 (+3.19%) |
+| LLY   | $  1326.73 | ▼ -4.38 (-0.33%) |
+| OKLO  | $    20.08 | ▲ +1.48 (+7.96%) |
+| V     | $   423.10 | ▲ +4.14 (+0.99%) |
+| MA    | $   646.46 | ▲ +3.82 (+0.59%) |
+| AMZN  | $   259.27 | ▲ +8.98 (+3.59%) |
+| DUOL  | $   171.83 | ▲ +7.43 (+4.52%) |
 
 ## Global News
-- Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says
-- US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap
-- US Supreme Court to review E Jean Carroll judgement against Trump
-- France's National Rally criticised over plan to attend tribute to Auschwitz survivor
-- Minnesota seeks arrest of immigration agent charged over Alex Pretti's death
-- Cuba says it is releasing more than 700 prisoners ahead of Christmas
-- Florida couple charged after pet raccoon kills baby at nursery
+- Sara Duterte ousted as Philippines vice-president and banned from politics
+- Israel's new government condemned for advancing plans for 3,000 settler homes
+- Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing
+- Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says
+- Sicily to offer €500 a month to stop young people leaving
+- Five countries first to receive cash from UN loss and damage climate fund
+- Teacher fined for taping children's mouths in Swedish preschool class
 
 ---
-_Updated 2026-12-16_
+_Updated 2026-12-17_
