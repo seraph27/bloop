@@ -1,34 +1,34 @@
-# Daily TL;DR — December 17, 2026
+# Daily TL;DR — December 18, 2026
 
 ## Portfolio
 | Ticker | Price | Change |
 |--------|------:|-------:|
-| NVDA  | $   138.11 | ▲ +14.83 (+12.03%) |
-| SPGI  | $   452.00 | ▲ +3.78 (+0.84%) |
-| META  | $   702.71 | ▲ +24.80 (+3.66%) |
-| AAPL  | $   328.59 | ▲ +2.02 (+0.62%) |
-| MSFT  | $   440.66 | ▲ +18.37 (+4.35%) |
-| GOOG  | $   276.12 | ▲ +14.16 (+5.41%) |
-| TSM   | $   356.29 | ▲ +22.89 (+6.87%) |
-| IONQ  | $    33.06 | ▲ +3.09 (+10.31%) |
-| COST  | $  1018.78 | ▲ +5.27 (+0.52%) |
-| ASML  | $  1395.03 | ▲ +65.57 (+4.93%) |
-| SPYM  | $    84.20 | ▲ +2.60 (+3.19%) |
-| LLY   | $  1326.73 | ▼ -4.38 (-0.33%) |
-| OKLO  | $    20.08 | ▲ +1.48 (+7.96%) |
-| V     | $   423.10 | ▲ +4.14 (+0.99%) |
-| MA    | $   646.46 | ▲ +3.82 (+0.59%) |
-| AMZN  | $   259.27 | ▲ +8.98 (+3.59%) |
-| DUOL  | $   171.83 | ▲ +7.43 (+4.52%) |
+| NVDA  | $   139.83 | ▲ +2.06 (+1.50%) |
+| SPGI  | $   461.33 | ▲ +7.35 (+1.62%) |
+| META  | $   713.79 | ▲ +9.99 (+1.42%) |
+| AAPL  | $   337.27 | ▲ +8.54 (+2.60%) |
+| MSFT  | $   452.97 | ▲ +13.77 (+3.14%) |
+| GOOG  | $   278.35 | ▲ +3.06 (+1.11%) |
+| TSM   | $   356.30 | ▼ -0.77 (-0.21%) |
+| IONQ  | $    36.28 | ▲ +3.23 (+9.77%) |
+| COST  | $  1036.34 | ▲ +16.64 (+1.63%) |
+| ASML  | $  1437.43 | ▲ +41.23 (+2.95%) |
+| SPYM  | $    85.43 | ▲ +1.12 (+1.33%) |
+| LLY   | $  1314.39 | ▼ -10.61 (-0.80%) |
+| OKLO  | $    21.44 | ▲ +1.22 (+6.03%) |
+| V     | $   428.90 | ▲ +5.26 (+1.24%) |
+| MA    | $   654.99 | ▲ +9.22 (+1.43%) |
+| AMZN  | $   265.27 | ▲ +5.84 (+2.25%) |
+| DUOL  | $   179.09 | ▲ +6.91 (+4.01%) |
 
 ## Global News
-- Sara Duterte ousted as Philippines vice-president and banned from politics
-- Israel's new government condemned for advancing plans for 3,000 settler homes
-- Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing
-- Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says
-- Sicily to offer €500 a month to stop young people leaving
-- Five countries first to receive cash from UN loss and damage climate fund
-- Teacher fined for taping children's mouths in Swedish preschool class
+- Ukraine strikes Russian bridge to Crimea, Russia says
+- Justin Timberlake tells documentary he was abused as a toddler
+- German states back commission to assess possible ban on far-right AfD
+- UN peacekeepers to phase out Lebanon withdrawal over next year
+- At least 15 migrants dead as dinghy hits rocks off Italian island
+- Black man stopped by police nearly a dozen times wins landmark Canada court case
+- Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed
 
 ---
-_Updated 2026-12-17_
+_Updated 2026-12-18_
