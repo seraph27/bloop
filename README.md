@@ -1,4 +1,4 @@
-# Daily TL;DR — December 19, 2026
+# Daily TL;DR — December 20, 2026
 
 ## Portfolio
 | Ticker | Price | Change |
@@ -22,13 +22,13 @@
 | DUOL  | $   176.68 | ▲ +4.50 (+2.61%) |
 
 ## Global News
-- Romania accuses Russia of attacking three cargo ships in Nato country's waters
-- Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel
-- Ukraine says it has identified suspect in Kyiv car bomb that killed senior general
-- Anglo American copper mine in Chile ordered to suspend operations after spill
-- Ukraine strikes Russian bridge to Crimea, Russia says
-- US says thousands of Somali refugees could be deported
-- Fiji extends state of disaster as El Niño fuels severe drought
+- Tens of thousands of Hezbollah supporters stage mass protest in central Beirut
+- Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says
+- Israeli PM Eisenkot says government 'will not surrender' after protests turn violent
+- Serbia seeks international help to investigate factory explosion 
+- Maldives says it has documents showing historic claim to Chagos Islands
+- Jordan executes three men over deadly church shooting
+- Iran bans sale of GTA 6 over violence and nudity
 
 ---
-_Updated 2026-12-19_
+_Updated 2026-12-20_
