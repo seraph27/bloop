@@ -1,34 +1,34 @@
-# Daily TL;DR — December 20, 2026
+# Daily TL;DR — December 21, 2026
 
 ## Portfolio
 | Ticker | Price | Change |
 |--------|------:|-------:|
-| NVDA  | $   141.22 | ▲ +3.45 (+2.50%) |
-| SPGI  | $   461.33 | ▲ +7.35 (+1.62%) |
-| META  | $   712.46 | ▲ +8.66 (+1.23%) |
-| AAPL  | $   337.76 | ▲ +9.03 (+2.75%) |
-| MSFT  | $   452.15 | ▲ +12.95 (+2.95%) |
-| GOOG  | $   278.61 | ▲ +3.32 (+1.21%) |
-| TSM   | $   355.06 | ▼ -2.01 (-0.56%) |
-| IONQ  | $    36.72 | ▲ +3.67 (+11.10%) |
-| COST  | $  1041.02 | ▲ +21.32 (+2.09%) |
-| ASML  | $  1434.43 | ▲ +38.23 (+2.74%) |
-| SPYM  | $    85.55 | ▲ +1.25 (+1.48%) |
-| LLY   | $  1315.00 | ▼ -10.00 (-0.75%) |
-| OKLO  | $    21.89 | ▲ +1.67 (+8.26%) |
-| V     | $   428.21 | ▲ +4.57 (+1.08%) |
-| MA    | $   654.80 | ▲ +9.03 (+1.40%) |
-| AMZN  | $   264.38 | ▲ +4.95 (+1.91%) |
-| DUOL  | $   176.68 | ▲ +4.50 (+2.61%) |
+| NVDA  | $   141.44 | ▲ +0.22 (+0.16%) |
+| SPGI  | $   465.43 | ▲ +4.10 (+0.89%) |
+| META  | $   722.49 | ▲ +10.03 (+1.41%) |
+| AAPL  | — | — |
+| MSFT  | $   458.76 | ▲ +6.61 (+1.46%) |
+| GOOG  | $   285.87 | ▲ +7.26 (+2.61%) |
+| TSM   | $   358.04 | ▲ +2.98 (+0.84%) |
+| IONQ  | $    36.23 | ▼ -0.49 (-1.33%) |
+| COST  | $  1030.56 | ▼ -10.46 (-1.00%) |
+| ASML  | $  1408.56 | ▼ -25.87 (-1.80%) |
+| SPYM  | $    86.06 | ▲ +0.51 (+0.60%) |
+| LLY   | $  1314.47 | ▼ -0.53 (-0.04%) |
+| OKLO  | $    21.88 | ▼ -0.01 (-0.05%) |
+| V     | $   432.70 | ▲ +4.49 (+1.05%) |
+| MA    | $   658.99 | ▲ +4.19 (+0.64%) |
+| AMZN  | $   269.62 | ▲ +5.24 (+1.98%) |
+| DUOL  | $   177.41 | ▲ +0.73 (+0.41%) |
 
 ## Global News
-- Tens of thousands of Hezbollah supporters stage mass protest in central Beirut
-- Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says
-- Israeli PM Eisenkot says government 'will not surrender' after protests turn violent
-- Serbia seeks international help to investigate factory explosion 
-- Maldives says it has documents showing historic claim to Chagos Islands
-- Jordan executes three men over deadly church shooting
-- Iran bans sale of GTA 6 over violence and nudity
+- US Congress passes AI chip export restrictions in wake of Nvidia scandal
+- Ukrainians in 'tormented city' see life upended by Russian strikes
+- Large mosaic unearthed at school where Aristotle taught Alexander the Great
+- Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace
+- Two polar bears killed in Iceland after rare sighting in country
+- Drug-carrying drones leave India's Punjab gripped by fear and addiction
+- Greenland's PM says plan made in case he was seized by US
 
 ---
-_Updated 2026-12-20_
+_Updated 2026-12-21_
