@@ -1,34 +1,34 @@
-# Daily TL;DR — December 21, 2026
+# Daily TL;DR — December 22, 2026
 
 ## Portfolio
 | Ticker | Price | Change |
 |--------|------:|-------:|
-| NVDA  | $   141.44 | ▲ +0.22 (+0.16%) |
-| SPGI  | $   465.43 | ▲ +4.10 (+0.89%) |
-| META  | $   722.49 | ▲ +10.03 (+1.41%) |
-| AAPL  | — | — |
-| MSFT  | $   458.76 | ▲ +6.61 (+1.46%) |
-| GOOG  | $   285.87 | ▲ +7.26 (+2.61%) |
-| TSM   | $   358.04 | ▲ +2.98 (+0.84%) |
-| IONQ  | $    36.23 | ▼ -0.49 (-1.33%) |
-| COST  | $  1030.56 | ▼ -10.46 (-1.00%) |
-| ASML  | $  1408.56 | ▼ -25.87 (-1.80%) |
-| SPYM  | $    86.06 | ▲ +0.51 (+0.60%) |
-| LLY   | $  1314.47 | ▼ -0.53 (-0.04%) |
-| OKLO  | $    21.88 | ▼ -0.01 (-0.05%) |
-| V     | $   432.70 | ▲ +4.49 (+1.05%) |
-| MA    | $   658.99 | ▲ +4.19 (+0.64%) |
-| AMZN  | $   269.62 | ▲ +5.24 (+1.98%) |
-| DUOL  | $   177.41 | ▲ +0.73 (+0.41%) |
+| NVDA  | $   134.93 | ▼ -6.51 (-4.60%) |
+| SPGI  | $   466.73 | ▲ +1.30 (+0.28%) |
+| META  | $   732.04 | ▲ +9.55 (+1.32%) |
+| AAPL  | $   341.54 | ▼ -0.47 (-0.14%) |
+| MSFT  | $   458.91 | ▲ +0.15 (+0.03%) |
+| GOOG  | $   286.02 | ▲ +0.15 (+0.05%) |
+| TSM   | $   347.09 | ▼ -10.95 (-3.06%) |
+| IONQ  | $    32.70 | ▼ -3.53 (-9.74%) |
+| COST  | $  1047.70 | ▲ +17.14 (+1.66%) |
+| ASML  | $  1350.00 | ▼ -58.56 (-4.16%) |
+| SPYM  | $    85.73 | ▼ -0.33 (-0.38%) |
+| LLY   | $  1321.72 | ▲ +7.25 (+0.55%) |
+| OKLO  | $    20.39 | ▼ -1.49 (-6.81%) |
+| V     | $   438.72 | ▲ +6.02 (+1.39%) |
+| MA    | $   669.88 | ▲ +10.89 (+1.65%) |
+| AMZN  | $   272.83 | ▲ +3.21 (+1.19%) |
+| DUOL  | — | — |
 
 ## Global News
-- US Congress passes AI chip export restrictions in wake of Nvidia scandal
-- Ukrainians in 'tormented city' see life upended by Russian strikes
-- Large mosaic unearthed at school where Aristotle taught Alexander the Great
-- Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace
-- Two polar bears killed in Iceland after rare sighting in country
-- Drug-carrying drones leave India's Punjab gripped by fear and addiction
-- Greenland's PM says plan made in case he was seized by US
+- Trump confirms deal to sell historic building near White House to his library foundation
+- What we know about Ukraine's new ballistic missile
+- Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire
+- Six members of Maradona's medical team guilty of contributing to his death
+- China and EU criticise US move to restrict AI chip exports
+- Serbia blast death toll rises to 20 as Russia continues to deny involvement
+- New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda
 
 ---
-_Updated 2026-12-21_
+_Updated 2026-12-22_
