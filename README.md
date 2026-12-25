@@ -1,4 +1,4 @@
-# Daily TL;DR — December 24, 2026
+# Daily TL;DR — December 25, 2026
 
 ## Portfolio
 | Ticker | Price | Change |
@@ -22,13 +22,13 @@
 | DUOL  | $   169.00 | ▲ +0.21 (+0.12%) |
 
 ## Global News
-- Zelensky and Putin say truce largely holding as Ukraine and allies call for extension
-- Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare
-- At least 19 people killed in suicide bombing at Pakistan funeral
-- Belgium's king uses Christmas message to call for end to political crisis
-- Sale of Meta smart glasses banned in Netherlands
-- Nasa shares image of 'Christmas Tree' star cluster on holiday eve
-- Australian mainland set for first white Christmas in 20 years
+- Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it
+- China warns of global economic chaos over US chip law
+- US storms leave over 200,000 without power and travel disrupted on Christmas Day
+- Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing
+- Demand for cash jumps in Canada after cyber-attack warning
+- South African influencer Sbahle Mpisane, 33, found dead in Johannesburg
+- As Bangladesh's ousted leader says she'll return any minute, people fear violence
 
 ---
-_Updated 2026-12-24_
+_Updated 2026-12-25_
