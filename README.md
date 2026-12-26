@@ -1,4 +1,4 @@
-# Daily TL;DR — December 25, 2026
+# Daily TL;DR — December 26, 2026
 
 ## Portfolio
 | Ticker | Price | Change |
@@ -22,13 +22,13 @@
 | DUOL  | $   169.00 | ▲ +0.21 (+0.12%) |
 
 ## Global News
-- Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it
-- China warns of global economic chaos over US chip law
-- US storms leave over 200,000 without power and travel disrupted on Christmas Day
-- Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing
-- Demand for cash jumps in Canada after cyber-attack warning
-- South African influencer Sbahle Mpisane, 33, found dead in Johannesburg
-- As Bangladesh's ousted leader says she'll return any minute, people fear violence
+- Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire
+- Finland accuses Russia of new airspace violation, days after shooting down suspected missile
+- Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC
+- Hezbollah protests hit airport again after Christmas pause in Beirut
+- Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria
+- Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return
+- Boko Haram kills 56 Chad soldiers near Niger border, army says
 
 ---
-_Updated 2026-12-25_
+_Updated 2026-12-26_
