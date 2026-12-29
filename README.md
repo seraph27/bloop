@@ -1,34 +1,34 @@
-# Daily TL;DR — December 27, 2026
+# Daily TL;DR — December 29, 2026
 
 ## Portfolio
 | Ticker | Price | Change |
 |--------|------:|-------:|
-| NVDA  | $   141.83 | ▲ +1.02 (+0.72%) |
-| SPGI  | $   470.15 | ▲ +1.39 (+0.30%) |
-| META  | $   736.89 | ▲ +6.67 (+0.91%) |
-| AAPL  | $   345.67 | ▲ +3.24 (+0.95%) |
-| MSFT  | $   466.63 | ▲ +6.42 (+1.40%) |
-| GOOG  | $   289.20 | ▲ +3.70 (+1.30%) |
-| TSM   | $   348.11 | ▼ -1.74 (-0.50%) |
-| IONQ  | $    31.02 | ▼ -0.19 (-0.61%) |
-| COST  | $  1051.81 | ▲ +5.24 (+0.50%) |
-| ASML  | $  1344.54 | ▼ -20.47 (-1.50%) |
-| SPYM  | $    87.07 | ▲ +0.65 (+0.75%) |
-| LLY   | $  1349.81 | ▲ +20.58 (+1.55%) |
-| OKLO  | $    20.72 | ▲ +0.24 (+1.17%) |
-| V     | $   447.41 | ▲ +6.65 (+1.51%) |
-| MA    | $   685.49 | ▲ +12.12 (+1.80%) |
-| AMZN  | $   274.21 | ▲ +0.97 (+0.35%) |
-| DUOL  | $   169.00 | ▲ +0.21 (+0.12%) |
+| NVDA  | $   141.85 | ▲ +0.02 (+0.01%) |
+| SPGI  | $   470.60 | ▲ +0.45 (+0.10%) |
+| META  | $   729.11 | ▼ -7.78 (-1.06%) |
+| AAPL  | $   343.76 | ▼ -1.91 (-0.55%) |
+| MSFT  | $   463.73 | ▼ -2.90 (-0.62%) |
+| GOOG  | $   285.76 | ▼ -3.44 (-1.19%) |
+| TSM   | — | — |
+| IONQ  | $    29.57 | ▼ -1.45 (-4.67%) |
+| COST  | $  1053.08 | ▲ +1.27 (+0.12%) |
+| ASML  | $  1402.11 | ▲ +57.57 (+4.28%) |
+| SPYM  | $    86.89 | ▼ -0.18 (-0.21%) |
+| LLY   | $  1346.24 | ▼ -3.57 (-0.26%) |
+| OKLO  | $    20.44 | ▼ -0.28 (-1.35%) |
+| V     | $   447.08 | ▼ -0.33 (-0.07%) |
+| MA    | $   682.01 | ▼ -3.48 (-0.51%) |
+| AMZN  | $   274.04 | ▼ -0.17 (-0.06%) |
+| DUOL  | $   172.68 | ▲ +3.68 (+2.18%) |
 
 ## Global News
+- Hasina's foiled homecoming tests India's gamble on Bangladesh
+- Trump says he will not sign bill that puts tight limits on AI chip exports 
+- Singapore becomes first country to charge Megaspeed in Nvidia chip scandal
+- Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles
+- Serbia's student-led movement declares victory in presidential election
+- Organisers detained after 21 die at Tiakola concert crush in Cameroon
 - Funeral held for Hezbollah commander killed in Israeli strike
-- Polls close in Serbia's election for new president weeks after Vučić ousted
-- US ambassador says Cuba's regime is 'shaky' as military activity draws attention
-- El Niño-linked heatwave in Bolivia kills 13, president says
-- Record Himalayan snow and rain raises threat of avalanches and landslides
-- More than 20 killed in crush at Cameroon stadium before Tiakola concert
-- Historic Paris BHV department store closes after 170 years
 
 ---
-_Updated 2026-12-27_
+_Updated 2026-12-29_
