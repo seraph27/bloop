@@ -1,34 +1,34 @@
-# Daily TL;DR — December 30, 2026
+# Daily TL;DR — December 31, 2026
 
 ## Portfolio
 | Ticker | Price | Change |
 |--------|------:|-------:|
-| NVDA  | $   136.67 | ▼ -3.44 (-2.46%) |
-| SPGI  | $   469.74 | ▼ -1.31 (-0.28%) |
-| META  | $   705.19 | ▼ -16.88 (-2.34%) |
-| AAPL  | $   339.98 | ▼ -3.42 (-1.00%) |
-| MSFT  | $   462.17 | ▲ +0.33 (+0.07%) |
-| GOOG  | $   278.39 | ▼ -3.36 (-1.19%) |
-| TSM   | $   341.38 | ▼ -1.21 (-0.35%) |
-| IONQ  | $    33.92 | ▲ +1.87 (+5.83%) |
-| COST  | $  1053.83 | ▼ -3.00 (-0.28%) |
-| ASML  | — | — |
-| SPYM  | $    85.84 | ▼ -0.78 (-0.90%) |
-| LLY   | $  1339.25 | ▼ -11.14 (-0.82%) |
-| OKLO  | $    19.45 | ▼ -0.78 (-3.86%) |
-| V     | $   443.11 | ▼ -3.78 (-0.85%) |
-| MA    | $   676.52 | ▼ -6.66 (-0.97%) |
-| AMZN  | $   271.84 | ▼ -2.15 (-0.78%) |
-| DUOL  | $   171.07 | ▲ +0.98 (+0.58%) |
+| NVDA  | $   134.85 | ▼ -1.82 (-1.33%) |
+| SPGI  | $   466.76 | ▼ -2.98 (-0.63%) |
+| META  | $   703.13 | ▼ -2.06 (-0.29%) |
+| AAPL  | $   337.33 | ▼ -2.65 (-0.78%) |
+| MSFT  | $   457.31 | ▼ -4.86 (-1.05%) |
+| GOOG  | $   277.68 | ▼ -0.71 (-0.26%) |
+| TSM   | $   339.09 | ▼ -2.29 (-0.67%) |
+| IONQ  | $    32.49 | ▼ -1.43 (-4.22%) |
+| COST  | $  1051.37 | ▼ -2.46 (-0.23%) |
+| ASML  | $  1354.29 | ▼ -13.38 (-0.98%) |
+| SPYM  | $    85.07 | ▼ -0.77 (-0.90%) |
+| LLY   | $  1326.73 | ▼ -12.52 (-0.93%) |
+| OKLO  | $    19.24 | ▼ -0.21 (-1.08%) |
+| V     | $   434.24 | ▼ -8.87 (-2.00%) |
+| MA    | $   663.60 | ▼ -12.92 (-1.91%) |
+| AMZN  | $   270.02 | ▼ -1.82 (-0.67%) |
+| DUOL  | $   173.78 | ▲ +2.71 (+1.58%) |
 
 ## Global News
-- Second 48-hour ceasefire between Ukraine and Russia takes effect
-- Cuba 'will not kneel before the empire', President Díaz-Canel says
-- Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack
-- Boss of Gucci owner apologises after saying they 'milk' big spenders like cows
-- Snapchat owner agrees to pay up to $500m in US child safety settlement
-- Bishop says more than 30 Christians beheaded in Mozambique
-- Bonding at Bite Club: The shark attack survivor group you hope to never join
+- At least 31 dead and dozens missing after avalanche buries Kashmir village
+- Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes
+- Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations
+- 'The toughest year for Cubans' - BBC reports from Havana
+- Trump signs legislation to ban Chinese cars from US market
+- Actor sues over Grand Theft Auto 6 character's resemblance to him
+- Tour bus crashes in Turkey, killing 23 and injuring 25
 
 ---
-_Updated 2026-12-30_
+_Updated 2026-12-31_
