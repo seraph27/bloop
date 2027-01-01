@@ -1,4 +1,4 @@
-# Daily TL;DR — December 31, 2026
+# Daily TL;DR — January 01, 2027
 
 ## Portfolio
 | Ticker | Price | Change |
@@ -22,13 +22,13 @@
 | DUOL  | $   173.78 | ▲ +2.71 (+1.58%) |
 
 ## Global News
-- At least 31 dead and dozens missing after avalanche buries Kashmir village
-- Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes
-- Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations
-- 'The toughest year for Cubans' - BBC reports from Havana
-- Trump signs legislation to ban Chinese cars from US market
-- Actor sues over Grand Theft Auto 6 character's resemblance to him
-- Tour bus crashes in Turkey, killing 23 and injuring 25
+- Kashmir villagers tell BBC they dug for avalanche survivors for days
+- Inside Havana shipyard targeted by US strikes
+- Cuba says drones targeted in US strikes were for 'defensive' use
+- Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say
+- 'Every step we take is a victory': One year on from deadly Swiss ski resort fire
+- Staff temporarily pulled out of UK embassy in Iran, says Foreign Office
+- In pictures: World rings in new year with spectacular celebrations
 
 ---
-_Updated 2026-12-31_
+_Updated 2027-01-01_
